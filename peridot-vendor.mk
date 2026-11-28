@@ -2354,3 +2354,22 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
+
+# Xiaomi prebuilt display HAL (matched with vendor SDM stack)
+PRODUCT_PACKAGES += \
+    libdisplayconfig.qti \
+    libdrmutils \
+    libgralloc.qti \
+    libgralloccore \
+    libgrallocutils \
+    libgpu_tonemapper \
+    libhistogram \
+    libqdMetaData \
+    libqdutils \
+    libsdmcore \
+    libsdmutils \
+    vendor.qti.hardware.display.composer-service \
+    vendor.qti.hardware.display.composer-service_peridot.xml
+
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc
