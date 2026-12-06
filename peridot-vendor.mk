@@ -2297,6 +2297,7 @@ PRODUCT_PACKAGES += \
     pm-service \
     port-bridge \
     power_off_alarm \
+    poweropt-service \
     ppd \
     qcc-vendor \
     qconfigfunctest \
@@ -2366,10 +2367,13 @@ PRODUCT_PACKAGES += \
     libhistogram \
     libqdMetaData \
     libqdutils \
+    libpowercallback \
+    libpowercore \
     libsdmcore \
     libsdmutils \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.display.composer-service_peridot.xml
 
 PRODUCT_COPY_FILES += \
-    vendor/xiaomi/peridot/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service_peridot.rc \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/poweropt-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/poweropt-service.rc
